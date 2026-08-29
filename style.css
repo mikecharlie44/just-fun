@@ -10,7 +10,6 @@ body {
 }
 
 .card {
-      
       width: 400px;
        padding: 20px;
        display: flex;
@@ -23,8 +22,6 @@ body {
        border-top: 6px solid rgb(240, 208, 240);
        border-right: 6px solid rgb(240, 208, 240);
        border-left: 6px solid rgb(240, 208, 240);
-
-
 }
 
 /* .bio {
